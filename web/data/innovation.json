@@ -1,82 +1,5 @@
 {
  "history": {
-  "2026-11-14": [
-   {
-    "ref": "048f055fdee172d8",
-    "titulo": "Choque de terras raras: perdas desproporcionais no PIB",
-    "tipo": "método",
-    "o_que_e_novo": "A coluna apresenta um modelo de rede de produção para quantificar perdas de produto causadas por uma escassez grande e permanente de terras raras. Segundo o resumo, em horizontes menores que um ano a perda de PIB começa em 0,6%, apesar de o mercado ser pequeno em valor.",
-    "como_funciona": "Modelos de rede (insumo-produto) rastreiam como um insumo de baixo valor, mas sem substituto no curto prazo, trava a produção dos setores que dependem dele, e isso se propaga pela cadeia. Com baixa elasticidade de substituição, a perda não é proporcional à participação do insumo no PIB. O resumo não detalha a calibração nem a faixa completa de resultados; é preciso ler o original.",
-    "calculo": "Aproximação de Hulten: ΔPIB ≈ participação do insumo × choque. Ex.: 0,1% × (−50%) = −0,05%. Com substituição baixa a perda real pode ser muito maior, como os 0,6% citados.",
-    "por_que_importa": "Mostra que a dependência de insumos críticos concentrados em poucos países é um risco macro, tema central de desenvolvimento e política industrial. Também questiona a ideia de que o peso de um setor no PIB mede sua importância.",
-    "como_aplicar": "Na empresa, mapeie insumos de baixo custo e sem substituto (peças, chips de validadores, ARLA) e calcule o custo de um ônibus parado por falta deles. No curso, use o caso em Estratégias de Desenvolvimento Comparadas.",
-    "conceito": "estado_desenv",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/macroeconomic-effects-rare-earth-supply-disruptions",
-    "titulo_original": "Macroeconomic effects of rare earth supply disruptions",
-    "publicado": "2026-11-14T00:00:00Z"
-   },
-   {
-    "ref": "531b0ff76f74698d",
-    "titulo": "IA: ganho de capacidade por dólar caiu cerca de 69%",
-    "tipo": "dado novo",
-    "o_que_e_novo": "Garicano e Imas estimam que as capacidades de IA melhoraram 1,91 vez mais rápido após outubro de 2025, mas o gasto em P&D cresceu 6,19 vezes e a força técnica 3,10 vezes. Assim, o ganho medido por dólar caiu cerca de 69% e por funcionário-ano cerca de 38%.",
-    "como_funciona": "É uma conta de produtividade da pesquisa: divide-se a aceleração do produto (capacidade) pela aceleração dos insumos (dinheiro e pessoas). Se os insumos crescem mais que o produto, os retornos marginais estão caindo. Isso contraria a tese de 'explosão de inteligência' autossustentada, embora dependa da métrica de capacidade escolhida.",
-    "calculo": "Ganho por dólar = 1,91 / 6,19 ≈ 0,31 → queda de ~69%. Por trabalhador = 1,91 / 3,10 ≈ 0,62 → queda de ~38%.",
-    "por_que_importa": "Dá uma forma simples e replicável de testar se uma onda tecnológica tem retornos crescentes ou decrescentes. É um bom ponto de debate sobre Schumpeter e sobre o ritmo real da difusão da IA.",
-    "como_aplicar": "Use a mesma razão produto/insumo para avaliar projetos de tecnologia na empresa (ex.: ganho em km rodados por real investido em telemetria). Em Inovação e Desenvolvimento, discuta retornos decrescentes da P&D.",
-    "conceito": "schumpeter",
-    "fonte": "Marginal Revolution",
-    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/are-we-witnessing-an-intelligence-explosion.html?utm_source=rss&utm_medium=rss&utm_campaign=are-we-witnessing-an-intelligence-explosion",
-    "titulo_original": "Are we witnessing an intelligence explosion?",
-    "publicado": "2026-11-13T18:39:00Z"
-   },
-   {
-    "ref": "388334eb878e1431",
-    "titulo": "IA na radiologia mudou a geografia do trabalho especializado",
-    "tipo": "descoberta",
-    "o_que_e_novo": "Com dados do Medicare dos EUA de 2013 a 2024, a coluna mostra que a difusão da IA não reduziu simplesmente o trabalho dos radiologistas, como previsões baseadas em tarefas sugeriam. O efeito relevante aparece em outra margem, ligada à geografia do trabalho; o resumo é cortado e não diz o resultado exato.",
-    "como_funciona": "Em vez de contar tarefas automatizáveis, o estudo observa o que de fato aconteceu com volume e localização dos laudos ao longo do tempo. A hipótese provável é que IA e telerradiologia permitem laudar à distância, redistribuindo trabalho entre regiões. É preciso ler o original para confirmar o mecanismo e a magnitude.",
-    "calculo": "",
-    "por_que_importa": "Sugere que a IA pode alterar onde o trabalho qualificado é feito, com efeitos sobre desigualdades regionais. Para periferias como o Maranhão, isso pode ser oportunidade de acesso ou risco de concentração.",
-    "como_aplicar": "Para o TCC, é um bom modelo de desenho empírico com dados administrativos em painel. Na empresa, pense em quais funções analíticas podem ser feitas remotamente com apoio de IA.",
-    "conceito": "regional",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/ai-and-geography-expert-work-evidence-radiology",
-    "titulo_original": "AI and the geography of expert work: Evidence from radiology",
-    "publicado": "2026-11-13T00:00:00Z"
-   },
-   {
-    "ref": "3d9a2e27233b00b7",
-    "titulo": "Ferrovias no México e migração para os EUA",
-    "tipo": "descoberta",
-    "o_que_e_novo": "A coluna estuda como a rede ferroviária mexicana construída entre 1880 e 1910 afetou a migração para os EUA no curto e no longo prazo. A ideia central é que a infraestrutura tem efeito ambíguo: reduz o custo de emigrar, mas também gera desenvolvimento local.",
-    "como_funciona": "No curto prazo, o trem barateia a viagem e facilita a saída. No longo prazo, a integração de mercados eleva renda local e pode reduzir o incentivo a emigrar. O efeito líquido é empírico; o resumo não traz os números.",
-    "calculo": "Efeito líquido = efeito custo de migrar (+) + efeito desenvolvimento local (−).",
-    "por_que_importa": "Ajuda a avaliar infraestrutura de transporte em regiões periféricas, como a Ferrovia Norte-Sul e Carajás no Maranhão. Liga transporte, desenvolvimento e desigualdade regional.",
-    "como_aplicar": "Use como referência metodológica para um TCC sobre transporte e migração no Maranhão. Na empresa, lembre que novas linhas também mudam fluxos de população e demanda no longo prazo.",
-    "conceito": "regional",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/short-and-long-run-effects-railroads-mexico-us-migration",
-    "titulo_original": "The short- and long-run effects of railroads on Mexico–US migration",
-    "publicado": "2026-11-11T00:00:00Z"
-   },
-   {
-    "ref": "p:2611.16556v1",
-    "titulo": "Localizar quebras de média em VARs de alta dimensão",
-    "tipo": "método",
-    "o_que_e_novo": "O artigo propõe um procedimento em três etapas para localizar mudanças de média em VARs de alta dimensão quando a dinâmica autorregressiva é a mesma entre regimes. Primeiro estima quebras preliminares ignorando a dependência e depois estima um VAR esparso comum longe dessas quebras.",
-    "como_funciona": "Etapa 1: busca pontos de mudança nas séries brutas. Etapa 2: estima um VAR esparso usando só períodos sem quebra, evitando contaminação. Etapa 3: refina a localização das quebras usando a estrutura estimada; o resumo é cortado, então detalhes da última etapa exigem ler o original.",
-    "calculo": "y_t = μ_t + A·y_(t−1) + e_t, com μ_t mudando em datas desconhecidas e A igual em todos os regimes.",
-    "por_que_importa": "Permite datar choques estruturais em muitas séries ao mesmo tempo, como mudanças de regime de preços. É útil para separar quebra real de dinâmica normal.",
-    "como_aplicar": "Em versão simples, teste quebras em séries de custo por km, diesel e passageiros (ex.: pós-reajuste ou pós-gratuidade). No Projeto de Pesquisa, serve como referência de método.",
-    "conceito": "regressao",
-    "fonte": "stat.ME",
-    "link": "http://arxiv.org/abs/2611.16556v1",
-    "titulo_original": "Localizing Mean Shifts in High-Dimensional Vector Autoregressive Models",
-    "publicado": "2026-11-12T09:44:53Z"
-   }
-  ],
   "2026-11-15": [
    {
     "ref": "821e6e11db341667",
@@ -1077,40 +1000,117 @@
     "titulo_original": "Central bank retail deposits in the past: Lessons for the central bank digital currency debate",
     "publicado": "2026-11-25T00:00:00Z"
    }
+  ],
+  "2026-11-28": [
+   {
+    "ref": "f5314d5d4ffaead1",
+    "titulo": "Ajuste fiscal por corte de gastos e produtividade regional na zona do euro",
+    "tipo": "descoberta",
+    "o_que_e_novo": "O estudo analisa consolidações fiscais baseadas em corte de gastos em 139 regiões da zona do euro entre 1999 e 2019. Usa uma nova medida de produtividade total dos fatores ajustada pela utilização da capacidade. O resumo indica efeitos diferentes conforme a exposição das regiões, mas corta antes do resultado, então é preciso ler o original.",
+    "como_funciona": "A ideia é separar a queda da produtividade 'verdadeira' da queda que vem só do uso menor de máquinas e trabalho em uma recessão. Com a PTF ajustada pela utilização, o autor compara regiões mais e menos expostas ao corte de gastos. Provavelmente usa projeções locais ou diferenças em diferenças com choques fiscais identificados por narrativa. Isso permite testar se a austeridade deixa uma cicatriz de longo prazo na capacidade produtiva (histerese).",
+    "calculo": "PTF = ln(Y) − α·ln(K·u) − (1−α)·ln(L·h), em que u é a utilização do capital e h as horas trabalhadas; o efeito é dado pela variação da PTF em t+h contra o choque fiscal em t.",
+    "por_que_importa": "O estudo conversa diretamente com o debate brasileiro sobre arcabouço fiscal e sobre se corte de investimento público reduz o crescimento potencial. A dimensão regional é relevante para o Nordeste, que depende mais do gasto federal.",
+    "como_aplicar": "Pode servir de modelo de desenho para um TCC sobre o efeito de cortes de transferências ou de investimento federal na produtividade dos estados nordestinos. Em Projeto de Pesquisa, vale replicar a lógica de exposição regional com dados do IBGE.",
+    "conceito": "divida",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/fiscal-consolidations-and-productivity-evidence-euro-area-regions",
+    "titulo_original": "Fiscal consolidations and productivity: Evidence from euro area regions",
+    "publicado": "2026-11-28T00:00:00Z"
+   },
+   {
+    "ref": "35a3f463a96ce73d",
+    "titulo": "Mercado de títulos corporativos cresce e o crédito bancário encolhe?",
+    "tipo": "dado novo",
+    "o_que_e_novo": "Segundo o Fed de Nova York, os títulos corporativos de empresas não financeiras dos EUA somavam 29% do PIB americano no fim de 2024. O texto investiga se esse crescimento substitui o crédito bancário. O resumo não traz a conclusão.",
+    "como_funciona": "Empresas grandes passam a se financiar por emissão de dívida direta no mercado, sem intermediação bancária. Os bancos podem então perder participação ou realocar crédito para empresas menores. A comparação entre países e ao longo do tempo mostra se as duas fontes são substitutas ou complementares.",
+    "calculo": "Participação dos títulos = títulos / (títulos + empréstimos bancários). Exemplo: 29% do PIB em títulos e 20% em empréstimos dá 29/49 ≈ 59%.",
+    "por_que_importa": "A estrutura de financiamento muda o custo de capital das empresas e a forma como a política monetária se transmite. No Brasil, as debêntures cresceram e são uma alternativa para financiar frota.",
+    "como_aplicar": "Na empresa, compare o custo de uma debênture ou nota comercial com o do Finame ou do CDC bancário no cálculo do WACC da renovação de frota.",
+    "conceito": "wacc",
+    "fonte": "Liberty Street Economics (Fed NY)",
+    "link": "https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/",
+    "titulo_original": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
+    "publicado": "2026-11-24T14:00:00Z"
+   },
+   {
+    "ref": "adb97d34c86cfdd3",
+    "titulo": "Cinco fatos sobre stablecoins com dados de carteiras",
+    "tipo": "dado novo",
+    "o_que_e_novo": "O estudo usa dados de blockchain por carteira de 2020 a 2025. Segundo os autores, o volume on-chain das stablecoins supera o do Bitcoin, a velocidade de circulação subiu muito e as transações migraram para valores baixos. Só o primeiro dos cinco fatos aparece no resumo.",
+    "como_funciona": "As stablecoins funcionam como moeda de transação, não só como reserva. A velocidade é medida como o volume dividido pelo estoque em circulação. O aumento das transferências pequenas sugere uso em pagamentos do dia a dia e em remessas.",
+    "calculo": "V = volume transacionado / oferta média. Exemplo: 10 trilhões de volume com oferta de 200 bilhões dá V = 50 por ano.",
+    "por_que_importa": "O tema liga-se ao capital fictício e a dinheiro privado lastreado em dólar, um ponto discutido em Economia Marxista II. Também afeta a dolarização informal e o controle monetário em países periféricos.",
+    "como_aplicar": "Use a métrica de velocidade como exemplo de construção de indicador em Projeto de Pesquisa. Pode ser ligado à nota sobre os pontos de estrangulamento das stablecoins na Europa (e4599ff367632a54).",
+    "conceito": "capficticio",
+    "fonte": "Marginal Revolution",
+    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html?utm_source=rss&utm_medium=rss&utm_campaign=five-facts-about-stablecoins",
+    "titulo_original": "Five Facts About Stablecoins",
+    "publicado": "2026-11-26T10:50:37Z"
+   },
+   {
+    "ref": "0544a2fcb5bc0895",
+    "titulo": "Os remédios GLP-1 aumentam a oferta de trabalho?",
+    "tipo": "descoberta",
+    "o_que_e_novo": "A pesquisa explora a diferença de subsídio na Dinamarca: o Ozempic é subsidiado para diabéticos, enquanto o Wegovy, com a mesma molécula, custa cerca de €4.000 por ano a quem o usa para emagrecer. Pelo resumo, o estudo avalia efeitos sobre o trabalho, mas os resultados não aparecem.",
+    "como_funciona": "A regra de subsídio cria variação no acesso ao remédio que pode ser usada como quase-experimento. Os autores comparam horas trabalhadas e emprego de quem tem e de quem não tem acesso. A saúde funciona como capital humano que eleva a produtividade e a oferta de trabalho.",
+    "calculo": "Diferenças em diferenças: efeito = (L_tratados,depois − L_tratados,antes) − (L_controle,depois − L_controle,antes).",
+    "por_que_importa": "É um exemplo claro de como uma política pública de saúde gera retorno econômico, com possível ganho fiscal via mais trabalho e mais impostos. O desenho de identificação é ótimo modelo para o TCC.",
+    "como_aplicar": "Pode ser discutido em Economia do Setor Público como avaliação de subsídio. Na empresa, inspira medir o efeito de programas de saúde de motoristas sobre absenteísmo.",
+    "conceito": "capital_humano",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/multimedia/do-glp-1s-help-people-work-more",
+    "titulo_original": "Do GLP-1s Help People Work More?",
+    "publicado": "2026-11-27T00:00:00Z"
+   },
+   {
+    "ref": "d0c6bf90b15efa49",
+    "titulo": "Ganhos de escala com um '28º regime' empresarial europeu",
+    "tipo": "política",
+    "o_que_e_novo": "A proposta é um regime jurídico opcional, válido em toda a União Europeia, para abertura, financiamento e falência de empresas. Simulações com modelo quantificam os ganhos econômicos. Os números não aparecem no resumo.",
+    "como_funciona": "A fragmentação de regras entre países eleva o custo fixo de expandir e impede que as firmas alcancem escala. Um regime único reduziria esse custo e realocaria recursos para as firmas mais produtivas. O modelo provavelmente é de heterogeneidade de firmas, com ganho de produtividade agregada.",
+    "calculo": "",
+    "por_que_importa": "Mostra como as instituições moldam a escala das firmas e a inovação, tema que se liga a sistemas nacionais de inovação. É um paralelo com a guerra fiscal e a fragmentação tributária entre estados brasileiros, que a reforma tributária tenta reduzir.",
+    "como_aplicar": "Use em Inovação e Desenvolvimento ou em Estratégias de Desenvolvimento Comparadas como caso de política institucional para dar escala às firmas.",
+    "conceito": "sni",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/helping-european-firms-achieve-continental-scale-quantifying-economic-gains-28th",
+    "titulo_original": "Helping European firms achieve continental scale: Quantifying the economic gains from a 28th regime",
+    "publicado": "2026-11-28T00:00:00Z"
+   }
   ]
  },
- "date": "2026-11-27",
- "created": "2026-11-27T15:17:31.614919+00:00",
+ "date": "2026-11-28",
+ "created": "2026-11-28T17:01:31.855469+00:00",
  "model": "claude-opus-5-5",
  "tendencias": [
   {
-   "tema": "Orçamento e gasto público",
-   "por_que": "O tema dobrou (de 25 para 50 manchetes) puxado pelo ciclo orçamentário de 2027: a CMO aprovou o relatório preliminar, a LDO recebeu 1.504 emendas, o relatório prevê R$ 12,8 bi para emendas de comissão e corte de R$ 2 bi do governo, e o relator defende novo ajuste fiscal para baixar juros. No plano local, a Câmara de São Luís aprovou a LDO 2027 com orçamento previsto de R$ 6,92 bilhões, e entidades questionam o uso de emendas parlamentares para bancar tarifa zero no transporte.",
-   "observar": "A votação final da LOA 2027 e o volume de emendas, para ver se o corte ao Executivo e a fonte de recursos da tarifa zero se mantêm, ponto que mexe direto com o financiamento do transporte e com o conteúdo de Administração Financeira e Orçamentária I.",
-   "ultimos7": 50,
-   "anteriores7": 25
-  },
-  {
    "tema": "Tarifas e comércio",
-   "por_que": "O tema junta dois sentidos de \"tarifa\". Um é o comercial: tarifas dos EUA sobre o açúcar brasileiro, a ameaça à Embraer e o tarifaço citado como motor de lobby. O outro é o de serviços públicos: revisão tarifária da Sabesp, com bancos projetando até 20%, reajuste de 4,63% da Corsan e o debate sobre tarifa zero de ônibus, que inclui a nova aliança de 13 entidades em Brasília buscando financiamento permanente. A alta de 130 para 215 manchetes parece vir mais da soma desses assuntos do que de um único evento.",
-   "observar": "Se a tarifa dos EUA sobre o açúcar e a Embraer se confirma e se a aliança pelo transporte consegue propor uma fonte de financiamento estável para a tarifa zero além das emendas.",
-   "ultimos7": 215,
-   "anteriores7": 130
+   "por_que": "O volume dobrou, mas o tema mistura assuntos diferentes: exportações do agro (carne bovina, genética Senepol, cooperativas, US$ 16 bilhões em outubro), bandeira tarifária verde da Aneel mantida em dezembro e uma avaliação do governo de que o novo tarifaço dos EUA busca proteger big techs. Parte do crescimento parece vir da palavra 'tarifa' em contextos de energia e transporte, não só de comércio exterior. O único fato propriamente de política comercial nas manchetes é o novo tarifaço americano.",
+   "observar": "Se o governo anuncia resposta ou negociação ao novo tarifaço dos EUA e quais setores brasileiros ele atinge, além da próxima decisão da Aneel sobre bandeira tarifária.",
+   "ultimos7": 230,
+   "anteriores7": 111
   },
   {
-   "tema": "Pobreza e desigualdade",
-   "por_que": "O crescimento é pequeno (de 11 para 14) e as manchetes são dispersas: alertas da ONU e do PAM sobre agravamento da fome mundial, com o PAM prevendo apoiar 91 milhões de pessoas em 2027, o calendário antecipado do Bolsa Família em dezembro e a crítica de um CEO ao programa por dificultar contratações. Há também manchetes que entram por classificação frouxa, como a captação da Kaszek, repetida três vezes. O sinal, portanto, é fraco.",
-   "observar": "Se o debate sobre Bolsa Família e mercado de trabalho ganha dados concretos, como emprego formal e taxa de participação, ou se continua só no plano da opinião.",
-   "ultimos7": 14,
-   "anteriores7": 11
+   "tema": "Orçamento e gasto público",
+   "por_que": "As manchetes mostram a tramitação da LDO de 2027 no Congresso, com 1.504 emendas, disputa sobre cortes e tentativas de proteger programas e alterar a meta fiscal, além da aprovação do relatório preliminar do Orçamento na CMO. Há também a suspensão, por Flávio Dino no STF, de emendas indicadas por Flávio Bolsonaro, e a Câmara de São Luís aprovou LDO de 2027 com orçamento previsto de R$ 6,92 bilhões. Um subtema relevante é o financiamento da Tarifa Zero por emendas parlamentares, questionado por entidades como a Aliança pelo Transporte.",
+   "observar": "Se a meta fiscal de 2027 é alterada na votação final da LDO e se surge fonte estável, fora de emendas, para financiar Tarifa Zero.",
+   "ultimos7": 50,
+   "anteriores7": 28
   },
   {
    "tema": "Inflação",
-   "por_que": "O volume subiu de 183 para 228 manchetes com a divulgação do IPCA-15 de novembro: alta de 0,22%, abaixo do esperado, mas com alimentos subindo 1,51% e tomate disparando 38,92%. Isso, somado à expectativa de Trabuco na Fazenda, derrubou os juros futuros. Pesam ainda o pedido do BC por projeções do impacto da reforma tributária na inflação antes do Copom e os dados de outros países, como Espanha a 4,1% e Tóquio a 2,9%.",
-   "observar": "O IPCA cheio de novembro e a decisão do próximo Copom, para ver se o alívio é temporário, como sugere uma das manchetes, e se a queda dos juros futuros se sustenta, o que afeta o custo de financiamento de frota.",
-   "ultimos7": 228,
-   "anteriores7": 183
+   "por_que": "O tema cresce com a troca no Ministério da Fazenda: várias manchetes tratam Trabuco como novo ministro e citam inflação, juros, crédito caro e dívida como seus desafios. Ao mesmo tempo, as manchetes indicam inflação de novembro desacelerando abaixo do esperado pelo mercado, IPCA-15 mais fraco e dólar recuando 5% na semana. O BC também pediu projeções do impacto da reforma tributária na inflação antes do próximo Copom.",
+   "observar": "A decisão e o comunicado do próximo Copom, sobretudo como tratam o impacto da reforma tributária e a nova equipe da Fazenda.",
+   "ultimos7": 227,
+   "anteriores7": 167
+  },
+  {
+   "tema": "Transporte coletivo e tarifas",
+   "por_que": "É o maior volume, mas as manchetes são dispersas: acidente, evento BBF 2026, integração em Pirituba, ônibus natalinos e tarifa zero pontual num evento. Os itens mais econômicos são a mudança no credenciamento de empresas para diesel com benefício de ICMS em Minas Gerais, a consulta de Cotia para nova concessão baseada na demanda e a janela extraordinária da ANTT, que mais que dobrou os mercados autorizados no rodoviário interestadual para 2.162. Pelas manchetes, não há um evento único que explique a alta.",
+   "observar": "As regras finais do benefício de ICMS no diesel em Minas, como possível referência para outros estados como o Maranhão, e a entrada de novas operadoras via ANTT.",
+   "ultimos7": 412,
+   "anteriores7": 326
   }
  ],
- "tendencias_date": "2026-11-27"
+ "tendencias_date": "2026-11-28"
 }
