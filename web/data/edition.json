@@ -1,32 +1,31 @@
 {
- "manchete": "Anúncio de Trabuco na Fazenda derruba o dólar, mas inflação, atividade fraca e dúvida fiscal seguem no radar; governo prorroga subvenção ao diesel",
+ "manchete": "Trabuco na Fazenda anima o mercado e reabre debate sobre cortes da Selic, enquanto economistas alertam para inflação no maior nível em quatro anos",
  "resumo": [
-  "Segundo a Agência Brasil, o dólar caiu quase 4% na sexta (27) e fechou em R$ 5,51 após a confirmação de Luiz Carlos Trabuco no comando da Fazenda no próximo governo Lula, acumulando recuo de pouco mais de 7% na semana. Importa porque câmbio mais baixo tende a aliviar preços de importados e combustíveis.",
-  "De acordo com o Valor, o alívio no câmbio não resolve tudo: inflação alta e atividade fraca serão desafios do novo ministro, e o real segue pressionado pela perspectiva de alta de juros nos EUA. É o elo entre política doméstica e paridade de juros.",
-  "Economistas da FGV, segundo a Exame, apontam elevado risco de recessão em 2027 e consideram insuficiente o pacote de ajuste fiscal; a Agência Senado informa que a LDO 2027 recebeu 1.504 emendas, várias tentando reduzir a meta fiscal a zero. Importa para a credibilidade fiscal e o rumo dos juros.",
-  "O Ministério da Fazenda prorrogou por mais 30 dias a subvenção de R$ 2,12 por litro de diesel, com custo potencial de até R$ 10,5 bilhões, segundo Folha e Valor (Portaria nº 3.522). Para a empresa de ônibus, isso segura o principal insumo variável do custo por km por mais um mês, mas é temporário.",
-  "Segundo o governo, conforme o Imirante, a nova tarifa de 10% dos EUA sobre aviões e açúcar busca desencorajar a regulação de big techs e pressionar por acordo de minerais críticos. Mostra o uso de política comercial como instrumento geopolítico.",
-  "O Diário do Transporte relata que Mato Grosso multou a Gênesis Bus por não pagar parcelas de outorga de contrato emergencial de R$ 91,7 milhões; a empresa já havia pedido revisão para reequilíbrio econômico-financeiro. É um caso prático de disputa contratual no setor."
+  "Segundo o G1, a chegada de Luiz Carlos Trabuco ao Ministério da Fazenda levou o Ibovespa a subir 6% na semana e o dólar a cair mais de 7% no mesmo período. Importa porque câmbio mais baixo alivia custos importados, como o diesel, e pode mudar o rumo dos juros.",
+  "De acordo com o Valor Econômico, o mercado já discute quando o Banco Central voltará a cortar a Selic, citando a melhora do câmbio e a possível melhora das expectativas de inflação. A Exame relata que economistas veem espaço para um ajuste fiscal mais gradual, desde que haja respaldo do presidente e medidas sobre gastos. Importa porque o custo do crédito, inclusive para renovar frota, depende dessa combinação entre política fiscal e monetária.",
+  "Segundo o Canal Rural, o mercado projeta alta do IPCA nos próximos meses, com pressão de alimentos, energia, câmbio e custos, podendo levar a inflação ao maior nível em quatro anos. Importa porque isso contraria a tese de cortes rápidos de juros e pesa nos índices usados em reajustes de contratos e tarifas.",
+  "Segundo o InfoMoney, a inadimplência no agro deve contribuir para enfraquecer o PIB em 2027, porque produtores com menos crédito podem adiar compras de máquinas e cortar gastos. Importa para o Maranhão, onde o agronegócio, com destaque para o Matopiba, sustenta parte da renda e da demanda regional.",
+  "Segundo o Tempo Real, o TCE-RJ suspendeu uma concessão de transporte público de R$ 108,5 milhões em Bom Jardim porque a tarifa ficou 28% acima do cálculo da prefeitura. Importa porque mostra como os órgãos de controle examinam a tarifa técnica e o equilíbrio econômico-financeiro das concessões de ônibus.",
+  "Segundo o InfoMoney e o Poder360, Lula disse querer elevar a taxa de investimento do país para mais de 20% do PIB e ampliar ou universalizar o Pé-de-Meia. Importa porque é uma meta de desenvolvimento que precisa ser compatibilizada com o ajuste fiscal em discussão."
  ],
  "acompanhar_hoje": [
-  "Comportamento do dólar na próxima sessão: se a queda pós-Trabuco se sustenta diante da alta da Treasury de 10 anos (4,94%)",
-  "Sinais da equipe de transição (Ceron e Trabuco) sobre meta fiscal e agenda além do ajuste",
-  "Andamento das emendas da LDO 2027 que tentam mudar a meta fiscal",
-  "Repasse da subvenção ao preço do diesel na bomba e qualquer indicação do que acontece após os 30 dias"
+  "Reação do dólar e da curva de juros futuros ao primeiro pregão após a semana de euforia com Trabuco.",
+  "Boletim Focus: projeções de IPCA e Selic para 2027, para checar se o mercado sustenta a tese de corte de juros ou a de inflação mais alta.",
+  "Preço do diesel nas refinarias, já que o Brent recuou cerca de 4% e o dólar caiu, o que pode aliviar o custo por km.",
+  "Detalhes do plano fiscal da nova equipe da Fazenda, sobretudo sobre gastos e previdência."
  ],
- "pergunta_estudo": "Em Economia do Setor Público: a subvenção de R$ 2,12 por litro ao diesel, paga a produtores e importadores, chega integralmente ao consumidor final (por exemplo, uma empresa de ônibus)? Discuta a incidência econômica do subsídio considerando as elasticidades de oferta e demanda e o custo fiscal frente ao debate da meta na LDO 2027.",
- "conceito": "tributacao",
+ "pergunta_estudo": "Em Economia Brasileira Contemporânea I: com a inflação projetada no maior nível em quatro anos e o câmbio em forte apreciação, como o tripé macroeconômico (metas de inflação, câmbio flutuante e meta fiscal) explica a possibilidade de cortes na Selic, e que papel um ajuste fiscal mais gradual teria nessa decisão?",
+ "conceito": "taylor",
  "itens": [
-  "c5a5904946d2dd72",
-  "9c8288626d05570d",
-  "b187edad18730b7f",
-  "531efc6beff775b9",
-  "8b158b953eb94b1a",
-  "d4a2096f45840b67",
-  "985ccbb8d1bfcc4b",
-  "a24e7e0a95cd336f"
+  "44163b0ffd424c81",
+  "7bf3486867911ba1",
+  "ec06544be5435e9c",
+  "5d353b558bf45e63",
+  "d9e777199880ece2",
+  "bfb5a8c9b488bb1c",
+  "1d1bf215b137ae8e"
  ],
- "date": "2026-11-28",
- "created": "2026-11-28T17:01:31.855469+00:00",
+ "date": "2026-11-29",
+ "created": "2026-11-29T13:33:55.259336+00:00",
  "model": "claude-opus-5-5"
 }

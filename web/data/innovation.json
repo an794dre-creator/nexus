@@ -1,82 +1,5 @@
 {
  "history": {
-  "2026-11-15": [
-   {
-    "ref": "821e6e11db341667",
-    "titulo": "Crescimento sozinho não salva as contas públicas da OCDE",
-    "tipo": "descoberta",
-    "o_que_e_novo": "Segundo coluna no VoxEU baseada em modelagem da OCDE, o papel do crescimento econômico para resolver tensões fiscais de longo prazo costuma ser superestimado. Sob as políticas atuais, nem um crescimento puxado por produtividade bastaria; seria preciso também contenção de gastos.",
-    "como_funciona": "A sustentabilidade da dívida depende da diferença entre juros reais e crescimento (r−g) e do resultado primário. Se o gasto (por exemplo, previdência e saúde, ou salários indexados) acompanha o crescimento, o ganho de arrecadação é parcialmente anulado. O resumo não detalha o modelo da OCDE; é preciso ler o original para ver as hipóteses de indexação e envelhecimento.",
-    "calculo": "Dívida estável exige primário p = d × (r − g)/(1 + g). Ex.: d = 80% do PIB, r = 4%, g = 2% → p ≈ 0,8 × 0,02/1,02 ≈ 1,57% do PIB.",
-    "por_que_importa": "É o núcleo do debate fiscal brasileiro (arcabouço, vinculações de gasto). Ajuda a avaliar com rigor o argumento de que 'basta crescer'.",
-    "como_aplicar": "Em Economia do Setor Público, refaça a conta acima com dados do Brasil (dívida bruta, Selic real, PIB) e teste cenários de g mais alto com gasto indexado.",
-    "conceito": "divida",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/growth-alone-unlikely-fiscal-saviour-resolving-long-run-fiscal-tensions-oecd",
-    "titulo_original": "Growth alone is an unlikely fiscal saviour; resolving long-run fiscal tensions in OECD countries also requires expenditure restraint",
-    "publicado": "2026-11-15T00:00:00Z"
-   },
-   {
-    "ref": "1dc91e5857021628",
-    "titulo": "IA em produção com 'elos fracos': ganhos lentos, riscos altos",
-    "tipo": "método",
-    "o_que_e_novo": "Post no Marginal Revolution discute um modelo de 'elos fracos' em que as tarefas são complementares. Nele, os ganhos da automação chegam devagar porque a produção fica limitada pela tarefa menos produtiva, mas a mesma complementaridade torna ataques mais danosos.",
-    "como_funciona": "Com baixa elasticidade de substituição entre tarefas (função CES próxima de Leontief), automatizar várias tarefas pouco eleva a produção se uma etapa continua lenta. Pelo mesmo motivo, sabotar uma única etapa derruba o todo. O resumo é cortado no valor da elasticidade; é preciso ler o original.",
-    "calculo": "Y = [Σ a_i·x_i^((σ−1)/σ)]^(σ/(σ−1)); com σ→0, Y ≈ min(x_1,...,x_n). Se 9 de 10 tarefas dobram de produtividade e uma não, Y quase não sobe.",
-    "por_que_importa": "Explica por que a IA demora a aparecer na produtividade agregada, um debate central em Inovação e Desenvolvimento. Também mostra que a dependência digital cria vulnerabilidade sistêmica.",
-    "como_aplicar": "Na empresa de ônibus, identifique o gargalo (manutenção, escala, bilhetagem) antes de investir em automação: o ganho vem de destravar o elo fraco.",
-    "conceito": "schumpeter",
-    "fonte": "Marginal Revolution",
-    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-and-complements.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-complements",
-    "titulo_original": "AI and complements",
-    "publicado": "2026-11-15T10:03:58Z"
-   },
-   {
-    "ref": "448359cebdc9c402",
-    "titulo": "Camada de inteligência financeira contínua com IA",
-    "tipo": "técnica de gestão",
-    "o_que_e_novo": "Segundo a McKinsey, um conjunto de ferramentas de IA integrado à área financeira pode melhorar muito a tomada de decisão, separando sinal de ruído de forma contínua ('always-on').",
-    "como_funciona": "Pelo resumo, dá para inferir monitoramento automático de indicadores, alertas de desvio e análises sob demanda no lugar de relatórios mensais estáticos. O detalhamento das ferramentas e da arquitetura não está no resumo; é preciso ler o original.",
-    "calculo": "Alerta de desvio: z = (custo/km real − média móvel 12m)/desvio-padrão; sinalizar se |z| > 2.",
-    "por_que_importa": "Para um controller, a vantagem está em detectar cedo desvios de custo e receita. Também conecta gestão orçamentária com análise de dados.",
-    "como_aplicar": "Monte um painel semanal de custo por km, consumo de diesel por veículo e IPK com alertas estatísticos por desvio, como na conta ilustrativa.",
-    "conceito": "custo_km",
-    "fonte": "McKinsey Insights",
-    "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/separating-signal-from-noise-the-always-on-finance-intelligence-layer",
-    "titulo_original": "Separating signal from noise: The always-on finance intelligence layer",
-    "publicado": "2026-11-15T17:15:59Z"
-   },
-   {
-    "ref": "50d55414fc15f330",
-    "titulo": "Inflação percebida conforme o canal de TV",
-    "tipo": "descoberta",
-    "o_que_e_novo": "Coluna no VoxEU sobre a Turquia indica que as expectativas de inflação se polarizam conforme a mídia que as pessoas consomem. O caixa mostra a inflação passada, mas o canal escolhido molda a inflação esperada.",
-    "como_funciona": "As expectativas são formadas por experiência própria e por informação mediada. Se os canais têm viés político, grupos diferentes ancoram expectativas diferentes, o que enfraquece a comunicação do banco central. Os dados e o método não aparecem no resumo; é preciso ler o original.",
-    "calculo": "",
-    "por_que_importa": "Metas de inflação dependem de expectativas ancoradas, e a polarização mina esse canal. Isso é relevante para o Brasil, onde o debate sobre o BC é politizado.",
-    "como_aplicar": "Ideia de TCC: cruzar expectativas de inflação de pesquisas brasileiras com perfil de consumo de mídia ou voto regional.",
-    "conceito": "taylor",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/multimedia/inflation-and-polarisation-reality",
-    "titulo_original": "Inflation and the Polarisation of Reality",
-    "publicado": "2026-11-13T00:00:00Z"
-   },
-   {
-    "ref": "p:2611.16747v1",
-    "titulo": "Desigualdade salarial muda a direção da pesquisa científica",
-    "tipo": "descoberta",
-    "o_que_e_novo": "Estudo com universidades públicas dos EUA propõe que a dispersão salarial não afeta só o quanto o cientista produz, mas o tipo de pesquisa que ele faz: estender linhas conhecidas ou explorar caminhos novos.",
-    "como_funciona": "A teoria de torneios prevê mais esforço com prêmios desiguais, e a comparação social prevê retração. O artigo trata o desempenho como multidimensional e, pelo resumo, testa se a desigualdade empurra para trabalho incremental ou exploratório. Resultados e método não estão no resumo; é preciso ler o original.",
-    "calculo": "",
-    "por_que_importa": "Liga incentivos à direção da inovação, tema de sistemas de inovação. Também ajuda a pensar a política salarial em universidades públicas brasileiras.",
-    "como_aplicar": "Em Inovação e Desenvolvimento ou Projeto de Pesquisa, use-o como modelo de desenho empírico com dados de pessoal público (por exemplo, docentes de universidades federais e produção no Lattes).",
-    "conceito": "sni",
-    "fonte": "econ.GN",
-    "link": "http://arxiv.org/abs/2611.16747v1",
-    "titulo_original": "Unequal Rewards and the Direction of Scientific Work: Evidence from U.S. Public Universities",
-    "publicado": "2026-11-12T12:58:45Z"
-   }
-  ],
   "2026-11-16": [
    {
     "ref": "48e65b7d4b2b40a4",
@@ -1077,40 +1000,117 @@
     "titulo_original": "Helping European firms achieve continental scale: Quantifying the economic gains from a 28th regime",
     "publicado": "2026-11-28T00:00:00Z"
    }
+  ],
+  "2026-11-29": [
+   {
+    "ref": "ceea667dda1e864e",
+    "titulo": "IA reduziu em quase 10% a demanda por trabalho em ocupações expostas",
+    "tipo": "descoberta",
+    "o_que_e_novo": "Segundo a coluna do VoxEU, com mais de 700 milhões de anúncios de emprego online em 110 economias, a demanda por trabalho caiu quase 10% nas ocupações mais expostas à IA. O dado novo é que esse efeito se estabilizou mesmo com a IA ficando mais capaz.",
+    "como_funciona": "Pelo resumo, dá para inferir um desenho de diferenças: compara-se a evolução de vagas em ocupações com alta e baixa exposição à IA, antes e depois da difusão dos modelos. A exposição costuma ser medida pelo grau em que as tarefas da ocupação podem ser feitas por IA. A estabilização sugere que, depois de um ajuste inicial, não houve perda contínua. O método exato precisa ser conferido no texto original.",
+    "calculo": "Efeito ≈ (Δvagas expostas) − (Δvagas pouco expostas); ex.: −6% − (+3,5%) ≈ −9,5%",
+    "por_que_importa": "É evidência em larga escala sobre destruição criadora em curso, e não só projeção. Ajuda a separar o medo de desemprego em massa de um choque localizado em certas ocupações.",
+    "como_aplicar": "Serve de modelo de desenho para o TCC em Projeto de Pesquisa (tratamento por exposição com base em dados de vagas, como os do CAGED). Na empresa, ajuda a mapear quais funções administrativas são mais expostas e quais, como motorista e manutenção, são menos.",
+    "conceito": "schumpeter",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/how-labour-demand-changing-ai-improves",
+    "titulo_original": "How labour demand is changing as AI improves",
+    "publicado": "2026-11-29T00:00:00Z"
+   },
+   {
+    "ref": "786c8af9ab8b5a42",
+    "titulo": "Dá para crescer e sair da dívida? Produtividade e sustentabilidade fiscal",
+    "tipo": "descoberta",
+    "o_que_e_novo": "Justin Wolfers argumenta que os EUA não conseguem sair da dívida só crescendo, e Tyler Cowen discorda. Cowen cita o estudo de Dynan, Elmendorf e Sheiner sobre o efeito de meio ponto percentual a mais de produtividade por ano. O resumo corta o número do estudo, então é preciso ler o original.",
+    "como_funciona": "A dívida em proporção do PIB evolui conforme o diferencial entre juros e crescimento e conforme o resultado primário. Mais produtividade eleva o crescimento e a receita. Mas pode também elevar os juros reais e gastos indexados a salários, o que anula parte do ganho. A divergência entre os dois autores está no tamanho desses efeitos de compensação.",
+    "calculo": "Δb = (r − g)/(1+g)·b − s; ex.: b=100%, r=4%, g=3,5% → Δb ≈ +0,48 p.p. sem superávit primário",
+    "por_que_importa": "É o núcleo da discussão sobre sustentabilidade da dívida que se vê em Economia do Setor Público. Também se aplica ao Brasil, onde o juro real alto pesa muito.",
+    "como_aplicar": "Refaça a conta com dados brasileiros (Selic real, crescimento do PIB, primário) para ver qual superávit primário estabiliza a dívida.",
+    "conceito": "divida",
+    "fonte": "Marginal Revolution",
+    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+    "titulo_original": "Can America grow its way out of debt?",
+    "publicado": "2026-11-29T06:05:34Z"
+   },
+   {
+    "ref": "ae1618e0b6256476",
+    "titulo": "Política climática não é um choque de oferta comum para o BC",
+    "tipo": "descoberta",
+    "o_que_e_novo": "A coluna do VoxEU mostra que as políticas de mitigação climática geram efeitos de curto e médio prazo que criam dilemas para os bancos centrais. Ela descreve os canais pelos quais isso acontece.",
+    "como_funciona": "Precificar carbono ou restringir emissões encarece a energia, o que eleva a inflação e reduz o produto. Ao mesmo tempo, exige investimento, o que pressiona a demanda. O banco central fica entre reagir à inflação ou acomodar o choque. Os detalhes dos canais estão no texto original.",
+    "calculo": "Regra de Taylor: i = r* + π + 0,5(π − π*) + 0,5(hiato); um choque de carbono eleva π e reduz o hiato, e os dois termos puxam em direções opostas",
+    "por_que_importa": "A transição energética mexe com o preço do diesel e com a política de juros. Isso afeta o custo de financiar frota.",
+    "como_aplicar": "Inclua cenários de preço de carbono e combustível no planejamento de custo por km. Avalie também a troca de frota por ônibus elétricos.",
+    "conceito": "taylor",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/not-just-another-supply-shock-monetary-policy-trade-offs-climate-mitigation-policies",
+    "titulo_original": "Not just another supply shock: Monetary policy trade-offs from climate mitigation policies",
+    "publicado": "2026-11-29T00:00:00Z"
+   },
+   {
+    "ref": "p:2611.34771v1",
+    "titulo": "Risco de crédito climático sob mercado de carbono",
+    "tipo": "método",
+    "o_que_e_novo": "O artigo propõe um modelo estrutural em que as empresas escolhem suas fontes de energia diante de um preço de carbono esperado. Nesse modelo, o preço realizado é o que equilibra o mercado em cada combinação de setor e região. O modelo é calibrado para medir o risco de crédito quando os tetos de emissão chegam a zero dentro do prazo da dívida.",
+    "como_funciona": "O ponto de partida é o modelo do tipo Merton: a empresa entra em default quando o valor dos ativos cai abaixo da dívida. O custo de carbono reduz o fluxo de caixa das empresas mais intensivas em emissões. O preço do carbono é determinado de forma endógena pelo teto de emissões. Os detalhes da calibração estão no artigo.",
+    "calculo": "Fluxo líquido = receita − custo energia − p_carbono × emissões; PD aumenta quando o fluxo líquido se aproxima do serviço da dívida",
+    "por_que_importa": "Os bancos devem passar a precificar o risco de carbono no crédito. Uma frota a diesel pode encarecer o financiamento no futuro.",
+    "como_aplicar": "Simule o fluxo de caixa da empresa com um custo hipotético de carbono por litro de diesel e veja o efeito na cobertura da dívida.",
+    "conceito": "wacc",
+    "fonte": "q-fin.RM",
+    "link": "http://arxiv.org/abs/2611.34771v1",
+    "titulo_original": "Modelling and Calibration of Climate-Related Credit Risk Under the Emissions Trading System",
+    "publicado": "2026-11-25T17:36:04Z"
+   },
+   {
+    "ref": "e0366f3f4fc7e104",
+    "titulo": "IA já propõe desenhos de pesquisa melhores que especialistas",
+    "tipo": "descoberta",
+    "o_que_e_novo": "Segundo o estudo citado, modelos de fronteira propõem desenhos de pesquisa que avaliadores humanos e LLMs consideram mais convincentes que os do principal especialista da área. Por outro lado, as perguntas de pesquisa propostas pela IA foram julgadas menos interessantes.",
+    "como_funciona": "Avaliadores compararam desenhos de pesquisa gerados por IA com os de especialistas. O resultado sugere que a IA é forte na identificação causal, mas fraca na escolha de perguntas relevantes. O resumo não detalha a amostra nem o protocolo.",
+    "calculo": "",
+    "por_que_importa": "Isso mostra onde a IA ajuda e onde não ajuda num TCC. A pergunta de pesquisa continua sendo o diferencial humano.",
+    "como_aplicar": "Defina você mesmo a pergunta do TCC, com base no transporte do Maranhão, e use a IA para criticar e melhorar a estratégia empírica.",
+    "conceito": "pesquisa",
+    "fonte": "Marginal Revolution",
+    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-research",
+    "titulo_original": "AI in research",
+    "publicado": "2026-11-25T18:51:23Z"
+   }
   ]
  },
- "date": "2026-11-28",
- "created": "2026-11-28T17:01:31.855469+00:00",
+ "date": "2026-11-29",
+ "created": "2026-11-29T13:33:55.259336+00:00",
  "model": "claude-opus-5-5",
  "tendencias": [
   {
    "tema": "Tarifas e comércio",
-   "por_que": "O volume dobrou, mas o tema mistura assuntos diferentes: exportações do agro (carne bovina, genética Senepol, cooperativas, US$ 16 bilhões em outubro), bandeira tarifária verde da Aneel mantida em dezembro e uma avaliação do governo de que o novo tarifaço dos EUA busca proteger big techs. Parte do crescimento parece vir da palavra 'tarifa' em contextos de energia e transporte, não só de comércio exterior. O único fato propriamente de política comercial nas manchetes é o novo tarifaço americano.",
-   "observar": "Se o governo anuncia resposta ou negociação ao novo tarifaço dos EUA e quais setores brasileiros ele atinge, além da próxima decisão da Aneel sobre bandeira tarifária.",
-   "ultimos7": 230,
-   "anteriores7": 111
+   "por_que": "O volume mais que dobrou (245 contra 112) e o tema mistura assuntos diferentes: manchetes sobre planos dos EUA de aumentar tarifas comerciais sobre Brasil, UE, China, Japão e outros convivem com notícias de exportações do agro (carne bovina, genética Senepol, cooperativas) e de fretes pressionados em 93% por exportações aquecidas. Uma parte relevante é sobre tarifa de transporte público, como a suspensão pelo TCE-RJ da concessão em Bom Jardim por tarifa 28% acima do cálculo da prefeitura e o projeto de passe livre e tarifa zero na RMBH aprovado em comissão da ALMG, então o crescimento não vem só de comércio exterior.",
+   "observar": "Se os EUA formalizam as novas tarifas e quais produtos brasileiros entram, e, no transporte, como o TCE-RJ trata o cálculo da tarifa técnica em Bom Jardim, um caso útil para a sua tarifa no Maranhão.",
+   "ultimos7": 245,
+   "anteriores7": 112
   },
   {
    "tema": "Orçamento e gasto público",
-   "por_que": "As manchetes mostram a tramitação da LDO de 2027 no Congresso, com 1.504 emendas, disputa sobre cortes e tentativas de proteger programas e alterar a meta fiscal, além da aprovação do relatório preliminar do Orçamento na CMO. Há também a suspensão, por Flávio Dino no STF, de emendas indicadas por Flávio Bolsonaro, e a Câmara de São Luís aprovou LDO de 2027 com orçamento previsto de R$ 6,92 bilhões. Um subtema relevante é o financiamento da Tarifa Zero por emendas parlamentares, questionado por entidades como a Aliança pelo Transporte.",
-   "observar": "Se a meta fiscal de 2027 é alterada na votação final da LDO e se surge fonte estável, fora de emendas, para financiar Tarifa Zero.",
-   "ultimos7": 50,
+   "por_que": "A alta (57 contra 28) é puxada sobretudo pela LDO de 2027, que recebeu 1.504 emendas no Congresso, algumas para proteger programas e outras para mudar a meta fiscal, inclusive zerando o superávit. Somam-se decisões do STF: a votação, em dezembro, de restrição a pautas-bombas e a suspensão por Flávio Dino de emendas indicadas por Flávio Bolsonaro. Há ainda o alerta de que a Tarifa Zero bancada só com emendas parlamentares pode virar problema crônico para prefeitos.",
+   "observar": "Qual meta fiscal sai na votação final da LDO 2027 e o resultado do julgamento do STF sobre pautas-bombas em dezembro (bom material para Administração Financeira e Orçamentária I e Economia do Setor Público).",
+   "ultimos7": 57,
    "anteriores7": 28
   },
   {
    "tema": "Inflação",
-   "por_que": "O tema cresce com a troca no Ministério da Fazenda: várias manchetes tratam Trabuco como novo ministro e citam inflação, juros, crédito caro e dívida como seus desafios. Ao mesmo tempo, as manchetes indicam inflação de novembro desacelerando abaixo do esperado pelo mercado, IPCA-15 mais fraco e dólar recuando 5% na semana. O BC também pediu projeções do impacto da reforma tributária na inflação antes do próximo Copom.",
-   "observar": "A decisão e o comunicado do próximo Copom, sobretudo como tratam o impacto da reforma tributária e a nova equipe da Fazenda.",
-   "ultimos7": 227,
-   "anteriores7": 167
+   "por_que": "Várias manchetes trazem a previsão de economistas de que choques de preços simultâneos levem o IPCA ao maior nível em quatro anos, puxado por alimentos (o tomate subiu 39% em novembro no IPCA-15, e Goiânia lidera a alta de alimentos na prévia). O tema também aparece ligado à troca no Ministério da Fazenda, cujo novo ministro enfrentaria inflação alta com atividade fraca. As manchetes não detalham quais são todos os choques além dos alimentos.",
+   "observar": "O IPCA cheio de novembro e se a alta se espalha para além dos alimentos, o que afeta índices de reajuste contratual da empresa.",
+   "ultimos7": 240,
+   "anteriores7": 162
   },
   {
-   "tema": "Transporte coletivo e tarifas",
-   "por_que": "É o maior volume, mas as manchetes são dispersas: acidente, evento BBF 2026, integração em Pirituba, ônibus natalinos e tarifa zero pontual num evento. Os itens mais econômicos são a mudança no credenciamento de empresas para diesel com benefício de ICMS em Minas Gerais, a consulta de Cotia para nova concessão baseada na demanda e a janela extraordinária da ANTT, que mais que dobrou os mercados autorizados no rodoviário interestadual para 2.162. Pelas manchetes, não há um evento único que explique a alta.",
-   "observar": "As regras finais do benefício de ICMS no diesel em Minas, como possível referência para outros estados como o Maranhão, e a entrada de novas operadoras via ANTT.",
-   "ultimos7": 412,
-   "anteriores7": 326
+   "tema": "Diesel e combustíveis",
+   "por_que": "O crescimento (189 contra 137) vem quase todo da prorrogação, por portaria do Ministério da Fazenda, da subvenção de R$ 2,12 por litro de diesel por mais 30 dias, com custo estimado de até R$ 10,5 bilhões segundo uma das manchetes. Há também debate sobre por que o governo não consegue retirar o subsídio e a pressão da Ubrabio por mais biodiesel na mistura. As manchetes não explicam o que motivou o subsídio originalmente.",
+   "observar": "O que o governo decide ao fim dos novos 30 dias, já que a retirada dos R$ 2,12 por litro pesaria direto no custo por km da sua frota e na tarifa técnica.",
+   "ultimos7": 189,
+   "anteriores7": 137
   }
  ],
- "tendencias_date": "2026-11-28"
+ "tendencias_date": "2026-11-29"
 }
