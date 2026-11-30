@@ -1,82 +1,5 @@
 {
  "history": {
-  "2026-11-16": [
-   {
-    "ref": "48e65b7d4b2b40a4",
-    "titulo": "Quanto a inflação reduz a dívida pública na zona do euro",
-    "tipo": "método",
-    "o_que_e_novo": "Segundo a coluna do VoxEU/CEPR, um novo arcabouço de decomposição da dívida mede quanto a inflação afetou a razão dívida/PIB dos cinco maiores emissores soberanos da zona do euro entre 2005 e 2025. O resumo não traz o resultado numérico, que precisa ser lido no original.",
-    "como_funciona": "A decomposição clássica separa a variação da dívida/PIB em juros reais, crescimento real, resultado primário e ajustes. A inflação reduz a razão porque infla o PIB nominal, mas pode elevar os juros nominais na rolagem, dependendo do prazo e da indexação da dívida. O método novo provavelmente isola esses canais, mas o detalhe exige a leitura do texto completo.",
-    "calculo": "Δb ≈ [(i − π − g)/(1 + π + g)]·b(t−1) − superávit primário. Exemplo: b = 80%, i = 3%, π = 4%, g = 1% → (3−4−1)/1,05·0,8 ≈ −1,5 p.p. ao ano só pelo efeito juros-crescimento.",
-    "por_que_importa": "É o núcleo da discussão de sustentabilidade fiscal em Economia do Setor Público e vale também para o Brasil, cuja dívida tem grande parte indexada à Selic e ao IPCA. Mostra que a inflação só reduz a dívida enquanto não é repassada aos juros.",
-    "como_aplicar": "Refaça a decomposição para a dívida bruta brasileira com dados do Banco Central como exercício ou tema de TCC, separando os efeitos de juros, inflação, crescimento e primário.",
-    "conceito": "divida",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/effects-inflation-euro-area-public-debt",
-    "titulo_original": "The effects of inflation on euro area public debt",
-    "publicado": "2026-11-16T00:00:00Z"
-   },
-   {
-    "ref": "p:2611.18116v1",
-    "titulo": "Pesos positivos não garantem inferência válida em TWFE",
-    "tipo": "método",
-    "o_que_e_novo": "O artigo mostra que a regressão com efeitos fixos duplos (TWFE) pode dar inferência inadequada mesmo quando todos os pesos de tratamento são positivos, se o efeito do tratamento variar entre grupos. Os autores propõem um diagnóstico que depende só do desenho do estudo.",
-    "como_funciona": "Sob uma variação local do efeito do tratamento, o viés no pior caso da estatística é (c/q)Γ, em que Γ = √N₁·‖w − u‖₂ mede a distância entre os pesos implícitos do TWFE (w) e pesos iguais (u). Como Γ depende só do desenho, pode ser calculado antes de olhar os resultados. Valores altos de Γ indicam que o TWFE se afasta do efeito médio simples.",
-    "calculo": "Γ = √N₁ × ‖w − u‖₂. Exemplo: N₁ = 100 células tratadas e ‖w − u‖₂ = 0,05 → Γ = 10 × 0,05 = 0,5.",
-    "por_que_importa": "Diferenças-em-diferenças com adoção escalonada é o método mais comum para avaliar políticas públicas, como a adoção de tarifa zero ou de subsídios por municípios. Um TCC que use TWFE precisa justificar a robustez do desenho.",
-    "como_aplicar": "Se o projeto de pesquisa usar DiD com municípios adotando a política em anos diferentes, calcule Γ e compare o TWFE com estimadores robustos, como o de Callaway-Sant'Anna.",
-    "conceito": "regressao",
-    "fonte": "econ.EM",
-    "link": "http://arxiv.org/abs/2611.18116v1",
-    "titulo_original": "Positive Weights Do Not Certify TWFE Inference: A Design Diagnostic under Treatment-Effect Heterogeneity",
-    "publicado": "2026-11-13T12:39:59Z"
-   },
-   {
-    "ref": "p:2611.18345v1",
-    "titulo": "Exploração e bem-estar num modelo sraffiano com preferências de consumo",
-    "tipo": "método",
-    "o_que_e_novo": "O artigo constrói um modelo sraffiano de reprodução simples em que preços e distribuição continuam determinados de forma clássica, mas trabalhadores e capitalistas escolhem de forma ótima o que consomem. O resumo indica que, com isso, a medida da mais-valia passa a depender dessas escolhas, mas a conclusão exata precisa ser lida no original.",
-    "como_funciona": "Na tradição clássica, o salário é uma cesta fixa e a exploração é medida pelo trabalho excedente contido nela. Aqui, cada classe escolhe sua cesta segundo as próprias preferências, aos preços de produção dados. Assim, o valor-trabalho do consumo dos trabalhadores, e portanto a taxa de exploração, deixa de ser fixo e passa a depender da demanda.",
-    "calculo": "Taxa de mais-valia e = (L − v)/v, em que L é o trabalho total e v o trabalho incorporado na cesta escolhida pelos trabalhadores. Se L = 8h e v = 5h, e = 0,6; se a cesta escolhida incorporar 4h, e = 1,0.",
-    "por_que_importa": "Liga diretamente Economia Marxista II ao debate sobre microfundamentos: mostra como medir exploração quando o consumo não é uma cesta fixa. Também ajuda a discutir as críticas de Sraffa e Steedman à teoria do valor.",
-    "como_aplicar": "Use como referência num seminário de Economia Marxista II comparando a cesta fixa clássica com o consumo escolhido; leia o artigo para entender os resultados sobre bem-estar.",
-    "conceito": "maisvalia",
-    "fonte": "econ.TH",
-    "link": "http://arxiv.org/abs/2611.18345v1",
-    "titulo_original": "Exploitation, class income and welfare in a Sraffian economy with consumption preferences",
-    "publicado": "2026-11-13T15:53:58Z"
-   },
-   {
-    "ref": "1cdc66429ac3823d",
-    "titulo": "Nova base de dados sobre a composição das reservas de 149 países",
-    "tipo": "dado novo",
-    "o_que_e_novo": "Segundo a coluna do VoxEU/CEPR, uma nova base pública traz a composição por moeda das reservas de 149 bancos centrais, em 23 moedas, de 1999 a 2026. Ela permite analisar país a país o que leva à escolha das moedas de reserva.",
-    "como_funciona": "A base aproveita o número crescente de bancos centrais que divulgam a participação de cada moeda em suas reservas. Isso permite ir além do agregado do FMI (COFER) e testar determinantes como comércio, dívida denominada em moeda estrangeira e sanções. Como os dados foram montados exige a leitura do original.",
-    "calculo": "Participação da moeda j = reservas na moeda j / reservas totais. Exemplo: US$ 200 bi em dólar sobre US$ 340 bi totais = 58,8%.",
-    "por_que_importa": "Ajuda a discutir a hierarquia monetária e a dependência periférica do dólar, tema do pensamento cepalino em Estratégias de Desenvolvimento Comparadas. Também é material para regressões em painel num TCC.",
-    "como_aplicar": "Baixe a base e compare o Brasil com outros emergentes num exercício sobre a hierarquia das moedas e a relação centro-periferia.",
-    "conceito": "cepal",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/inside-central-banks-currency-portfolios-new-evidence-149-countries-and-23-currencies",
-    "titulo_original": "Inside central banks’ currency portfolios: New evidence from 149 countries and 23 currencies",
-    "publicado": "2026-11-16T00:00:00Z"
-   },
-   {
-    "ref": "06ea7758863a8441",
-    "titulo": "Risco cambial explica tanto as taxas de remessa quanto o markup",
-    "tipo": "descoberta",
-    "o_que_e_novo": "Segundo a coluna, em 339 corredores de remessas o risco cambial assumido pelas operadoras de transferência explica as tarifas tanto quanto as margens de lucro. Isso desafia a ideia de que tarifas altas refletem apenas falta de concorrência.",
-    "como_funciona": "A operadora de transferência fica exposta à variação do câmbio entre o momento em que recebe e o momento em que entrega a moeda. Esse risco é cobrado como um prêmio embutido na tarifa. Em corredores com câmbio mais volátil, o prêmio é maior, mesmo com concorrência; a especificação econométrica precisa ser conferida no original.",
-    "calculo": "Tarifa ≈ custo + markup + prêmio de risco; prêmio ≈ k·σ(câmbio). Exemplo: com σ = 2% e k = 0,5, o prêmio é de 1% do valor enviado.",
-    "por_que_importa": "Mostra que separar poder de mercado de custo de risco muda a política adequada: mais concorrência ou instrumentos de hedge. A mesma lógica vale para avaliar se um preço alto vem de oligopólio ou de risco.",
-    "como_aplicar": "Na empresa de ônibus, aplique a mesma decomposição ao preço do diesel ou de peças importadas, separando o repasse cambial da margem do fornecedor ao negociar contratos.",
-    "conceito": "cournot",
-    "fonte": "VoxEU / CEPR",
-    "link": "https://cepr.org/voxeu/columns/currency-risk-drives-remittance-fees-much-markups-do",
-    "titulo_original": "Currency risk drives remittance fees as much as markups do",
-    "publicado": "2026-11-16T00:00:00Z"
-   }
-  ],
   "2026-11-17": [
    {
     "ref": "p:2611.21230v1",
@@ -1077,40 +1000,117 @@
     "titulo_original": "AI in research",
     "publicado": "2026-11-25T18:51:23Z"
    }
+  ],
+  "2026-11-30": [
+   {
+    "ref": "p:2611.37293v1",
+    "titulo": "Regras de extração com IA mudam as conclusões empíricas",
+    "tipo": "descoberta",
+    "o_que_e_novo": "Segundo o artigo, dois pesquisadores com o mesmo modelo de linguagem, o mesmo prompt e os mesmos documentos podem construir variáveis financeiras diferentes e chegar a conclusões opostas. O autor usou 15.600 relatórios 10-K (2000-2025) processados por quatro configurações de LLM.",
+    "como_funciona": "As respostas do modelo ficam guardadas e são 'reprocessadas' sob regras alternativas: como aceitar uma resposta (tudo ou nada versus parcial), de qual seção do documento extrair e como rotular. A diferença entre as variáveis resultantes mostra quanto do resultado vem de escolhas do pesquisador, e não dos dados. O resumo não detalha os números finais, então é preciso ler o original.",
+    "calculo": "Sensibilidade = coeficiente estimado com a regra A menos o coeficiente com a regra B; se o sinal muda, a conclusão depende da regra.",
+    "por_que_importa": "Quem usar IA para montar uma base de dados no TCC precisa documentar essas regras, porque elas são graus de liberdade ocultos. É um ponto metodológico novo de reprodutibilidade.",
+    "como_aplicar": "No Projeto de Pesquisa, registre o prompt, a regra de aceitação e a seção usada, e rode uma checagem de robustez com regras alternativas.",
+    "conceito": "pesquisa",
+    "fonte": "cs.CL",
+    "link": "http://arxiv.org/abs/2611.37293v1",
+    "titulo_original": "From Prompt to Variable: How Acceptance, Section, and Label Rules Shape LLM-Extracted Financial Disclosures",
+    "publicado": "2026-11-27T11:29:10Z"
+   },
+   {
+    "ref": "p:2611.37296v1",
+    "titulo": "Concordância entre duas IAs não garante acerto",
+    "tipo": "descoberta",
+    "o_que_e_novo": "O estudo testa se dois LLMs diferentes que chegam à mesma resposta indicam precisão, usando cláusulas de dívida (covenants) em relatórios 10-K. Pelo título, a concordância deixa passar erros que os dois modelos cometem juntos.",
+    "como_funciona": "O consenso entre modelos supõe que os erros são independentes. Se os modelos compartilham vieses de treino, os erros se correlacionam e a concordância passa a certificar respostas erradas. O resumo não traz as taxas, então é preciso conferir no original.",
+    "calculo": "Com erros independentes de 10% cada, a chance de erro conjunto é 0,1 × 0,1 = 1%. Com erros correlacionados, ela pode chegar perto de 10%.",
+    "por_que_importa": "Muitos processos de automação de dados confiam no consenso como controle de qualidade. Isso vale também para conferir contratos e relatórios na empresa.",
+    "como_aplicar": "Ao usar IA para ler contratos de financiamento de frota ou de concessão, confira manualmente uma amostra mesmo quando os modelos concordam.",
+    "conceito": "regressao",
+    "fonte": "cs.CL",
+    "link": "http://arxiv.org/abs/2611.37296v1",
+    "titulo_original": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+    "publicado": "2026-11-27T11:29:51Z"
+   },
+   {
+    "ref": "4cfe84ec6f100b9a",
+    "titulo": "Base nova sobre nascimento e morte de moedas desde 1850",
+    "tipo": "dado novo",
+    "o_que_e_novo": "Segundo a coluna da VoxEU, foi criada uma base de moedas emitidas por Estados entre 1850 e 2026. Ela registra 568 moedas, das quais 163 ainda circulam.",
+    "como_funciona": "A base cataloga decisões como entrar em uma união monetária, lançar uma moeda nacional ou adotar uma moeda estrangeira. Com isso é possível calcular a vida mediana das moedas e associá-las a crises. O valor da mediana aparece cortado no resumo, então é preciso ler o original.",
+    "calculo": "Taxa de sobrevivência = 163 ÷ 568 ≈ 28,7%.",
+    "por_que_importa": "Dá base empírica para discutir as reformas monetárias brasileiras até o Plano Real. Também é uma fonte possível de dados para um TCC.",
+    "como_aplicar": "Use a base para situar as trocas de moeda do Brasil em comparação internacional, em Economia Brasileira Contemporânea I.",
+    "conceito": "plano_real",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/birth-and-death-currencies-1850",
+    "titulo_original": "The birth and death of currencies since 1850",
+    "publicado": "2026-11-30T00:00:00Z"
+   },
+   {
+    "ref": "bba5ddb2fa009ef8",
+    "titulo": "FMI e Banco Mundial revisam o quadro de sustentabilidade da dívida",
+    "tipo": "política",
+    "o_que_e_novo": "O FMI e o Banco Mundial concluíram a revisão de 2026 do quadro de sustentabilidade da dívida para países de baixa renda. A coluna argumenta que o quadro já está obsoleto e deveria ter sido reformulado em 2017.",
+    "como_funciona": "O quadro compara indicadores de dívida, como dívida sobre PIB e serviço da dívida sobre exportações, com limites que variam conforme a capacidade institucional de cada país. O resumo corta antes de explicar o que a coluna considera ultrapassado, então é preciso ler o original.",
+    "calculo": "Dívida estável quando o saldo primário ≥ (r − g) ÷ (1 + g) × dívida/PIB.",
+    "por_que_importa": "Essas regras definem o acesso ao crédito da periferia, um tema central da leitura centro-periferia. Liga-se diretamente a Economia do Setor Público.",
+    "como_aplicar": "Compare os critérios do quadro com a regra fiscal brasileira em Economia do Setor Público.",
+    "conceito": "divida",
+    "fonte": "VoxEU / CEPR",
+    "link": "https://cepr.org/voxeu/columns/obsolete-imf-and-world-banks-2026-low-income-country-debt-sustainability-framework",
+    "titulo_original": "Obsolete: The IMF and World Bank’s 2026 Low-Income Country Debt Sustainability Framework",
+    "publicado": "2026-11-30T00:00:00Z"
+   },
+   {
+    "ref": "p:2611.37124v1",
+    "titulo": "Redes de fornecedores se reorganizam em blocos",
+    "tipo": "descoberta",
+    "o_que_e_novo": "O estudo usa registros japoneses de fornecedores e clientes de 2007 a 2024. A amostra comum cobre 1,45 milhão de firmas, com 2,92 milhões de rompimentos e 3,84 milhões de novas ligações, e mostra que a troca de parceiros se concentra.",
+    "como_funciona": "Os autores medem se a troca de parceiros se agrupa dentro da mesma firma, em torno de eventos de ruptura e entre firmas conectadas. Ou seja, quando uma firma rompe um vínculo, ela e seus vizinhos tendem a reorganizar vários vínculos ao mesmo tempo. Os detalhes do método estão no original.",
+    "calculo": "",
+    "por_que_importa": "É evidência micro de reestruturação produtiva no espírito da destruição criadora. Ajuda a pensar em choques que se propagam pelas cadeias de fornecimento.",
+    "como_aplicar": "Na empresa, mapeie a dependência de fornecedores de diesel, pneus e peças para antecipar rupturas que podem vir em cadeia.",
+    "conceito": "schumpeter",
+    "fonte": "econ.GN",
+    "link": "http://arxiv.org/abs/2611.37124v1",
+    "titulo_original": "Clustered Rewiring in Production Networks",
+    "publicado": "2026-11-27T09:13:37Z"
+   }
   ]
  },
- "date": "2026-11-29",
- "created": "2026-11-29T13:33:55.259336+00:00",
+ "date": "2026-11-30",
+ "created": "2026-11-30T15:45:10.045652+00:00",
  "model": "claude-opus-5-5",
  "tendencias": [
   {
    "tema": "Tarifas e comércio",
-   "por_que": "O volume mais que dobrou (245 contra 112) e o tema mistura assuntos diferentes: manchetes sobre planos dos EUA de aumentar tarifas comerciais sobre Brasil, UE, China, Japão e outros convivem com notícias de exportações do agro (carne bovina, genética Senepol, cooperativas) e de fretes pressionados em 93% por exportações aquecidas. Uma parte relevante é sobre tarifa de transporte público, como a suspensão pelo TCE-RJ da concessão em Bom Jardim por tarifa 28% acima do cálculo da prefeitura e o projeto de passe livre e tarifa zero na RMBH aprovado em comissão da ALMG, então o crescimento não vem só de comércio exterior.",
-   "observar": "Se os EUA formalizam as novas tarifas e quais produtos brasileiros entram, e, no transporte, como o TCE-RJ trata o cálculo da tarifa técnica em Bom Jardim, um caso útil para a sua tarifa no Maranhão.",
-   "ultimos7": 245,
-   "anteriores7": 112
+   "por_que": "O tema mistura dois sentidos de 'tarifa'. De um lado, há manchetes de comércio exterior: a China passa a controlar a exportação de robôs e tecnologias relacionadas, os EUA podem endurecer restrições a chips para a China e fabricantes de trens e concessionárias de ferrovias disputam tarifas de importação. De outro, boa parte do crescimento vem do debate sobre a PEC da Tarifa Zero no transporte, com o presidente da NTU dizendo que ela 'não dará certo' e Zeca Dirceu pedindo urgência na Câmara. Por isso, o salto no número de manchetes não indica sozinho uma escalada comercial.",
+   "observar": "Se a PEC da Tarifa Zero ganha regime de urgência na Câmara e se os EUA de fato anunciam novas restrições a chips.",
+   "ultimos7": 250,
+   "anteriores7": 110
   },
   {
    "tema": "Orçamento e gasto público",
-   "por_que": "A alta (57 contra 28) é puxada sobretudo pela LDO de 2027, que recebeu 1.504 emendas no Congresso, algumas para proteger programas e outras para mudar a meta fiscal, inclusive zerando o superávit. Somam-se decisões do STF: a votação, em dezembro, de restrição a pautas-bombas e a suspensão por Flávio Dino de emendas indicadas por Flávio Bolsonaro. Há ainda o alerta de que a Tarifa Zero bancada só com emendas parlamentares pode virar problema crônico para prefeitos.",
-   "observar": "Qual meta fiscal sai na votação final da LDO 2027 e o resultado do julgamento do STF sobre pautas-bombas em dezembro (bom material para Administração Financeira e Orçamentária I e Economia do Setor Público).",
+   "por_que": "O principal motor é a LDO 2027, que recebeu 1.504 emendas de deputados e senadores. Segundo as manchetes, as emendas tentam proteger programas e alterar a meta fiscal, e há quem queira zerar o superávit. Também pesam o STF, com uma votação prevista para dezembro sobre restrição a 'pautas-bombas' e a suspensão, por Flávio Dino, de emendas indicadas por Flávio Bolsonaro.",
+   "observar": "O parecer do relator da LDO 2027 sobre a meta fiscal: se mantém o superávit ou acolhe as emendas que querem zerá-lo.",
    "ultimos7": 57,
-   "anteriores7": 28
+   "anteriores7": 29
   },
   {
    "tema": "Inflação",
-   "por_que": "Várias manchetes trazem a previsão de economistas de que choques de preços simultâneos levem o IPCA ao maior nível em quatro anos, puxado por alimentos (o tomate subiu 39% em novembro no IPCA-15, e Goiânia lidera a alta de alimentos na prévia). O tema também aparece ligado à troca no Ministério da Fazenda, cujo novo ministro enfrentaria inflação alta com atividade fraca. As manchetes não detalham quais são todos os choques além dos alimentos.",
-   "observar": "O IPCA cheio de novembro e se a alta se espalha para além dos alimentos, o que afeta índices de reajuste contratual da empresa.",
-   "ultimos7": 240,
-   "anteriores7": 162
+   "por_que": "A alta vem sobretudo da atualização da cesta do IPCA para 2027 pelo IBGE. Entram vacinas e acessórios de celular, saem correio e telefone fixo, e Transportes ampliam a liderança como componente de maior peso do índice. Somam-se o Boletim Focus, que aponta inflação de 5,19% e crescimento abaixo de 1% em 2027, e a volta do Tesouro IPCA+ 2032 a 7,44%.",
+   "observar": "Os próximos Boletins Focus, para ver se a projeção de inflação de 2027 continua subindo, e o peso exato de ônibus urbano e combustíveis na nova cesta do IPCA.",
+   "ultimos7": 230,
+   "anteriores7": 166
   },
   {
-   "tema": "Diesel e combustíveis",
-   "por_que": "O crescimento (189 contra 137) vem quase todo da prorrogação, por portaria do Ministério da Fazenda, da subvenção de R$ 2,12 por litro de diesel por mais 30 dias, com custo estimado de até R$ 10,5 bilhões segundo uma das manchetes. Há também debate sobre por que o governo não consegue retirar o subsídio e a pressão da Ubrabio por mais biodiesel na mistura. As manchetes não explicam o que motivou o subsídio originalmente.",
-   "observar": "O que o governo decide ao fim dos novos 30 dias, já que a retirada dos R$ 2,12 por litro pesaria direto no custo por km da sua frota e na tarifa técnica.",
-   "ultimos7": 189,
-   "anteriores7": 137
+   "tema": "Transporte coletivo e tarifas",
+   "por_que": "O volume já era alto e cresceu com três frentes. A primeira é a PEC da Tarifa Zero, criticada pela NTU. A segunda é o alerta do setor de que o fim da escala 6x1 agravaria a falta de mão de obra nos ônibus. A terceira é um conflito sobre atraso de subsídios às empresas de ônibus, em que Tiago Amaral respondeu 'sem interesse' a uma tentativa de mediação do MPT. As demais manchetes são locais e dispersas, sobre itinerários, planos de mobilidade e seminários.",
+   "observar": "O avanço da PEC da Tarifa Zero e da proposta de fim da 6x1 no Congresso, pois ambas mexem diretamente na tarifa técnica e no custo de pessoal por km da sua empresa.",
+   "ultimos7": 436,
+   "anteriores7": 346
   }
  ],
- "tendencias_date": "2026-11-29"
+ "tendencias_date": "2026-11-30"
 }

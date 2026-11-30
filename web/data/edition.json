@@ -1,31 +1,34 @@
 {
- "manchete": "Trabuco na Fazenda anima o mercado e reabre debate sobre cortes da Selic, enquanto economistas alertam para inflação no maior nível em quatro anos",
+ "manchete": "Focus piora inflação e PIB, IBGE muda a cesta do IPCA com transportes ganhando peso e a PEC da Tarifa Zero divide setor e Congresso",
  "resumo": [
-  "Segundo o G1, a chegada de Luiz Carlos Trabuco ao Ministério da Fazenda levou o Ibovespa a subir 6% na semana e o dólar a cair mais de 7% no mesmo período. Importa porque câmbio mais baixo alivia custos importados, como o diesel, e pode mudar o rumo dos juros.",
-  "De acordo com o Valor Econômico, o mercado já discute quando o Banco Central voltará a cortar a Selic, citando a melhora do câmbio e a possível melhora das expectativas de inflação. A Exame relata que economistas veem espaço para um ajuste fiscal mais gradual, desde que haja respaldo do presidente e medidas sobre gastos. Importa porque o custo do crédito, inclusive para renovar frota, depende dessa combinação entre política fiscal e monetária.",
-  "Segundo o Canal Rural, o mercado projeta alta do IPCA nos próximos meses, com pressão de alimentos, energia, câmbio e custos, podendo levar a inflação ao maior nível em quatro anos. Importa porque isso contraria a tese de cortes rápidos de juros e pesa nos índices usados em reajustes de contratos e tarifas.",
-  "Segundo o InfoMoney, a inadimplência no agro deve contribuir para enfraquecer o PIB em 2027, porque produtores com menos crédito podem adiar compras de máquinas e cortar gastos. Importa para o Maranhão, onde o agronegócio, com destaque para o Matopiba, sustenta parte da renda e da demanda regional.",
-  "Segundo o Tempo Real, o TCE-RJ suspendeu uma concessão de transporte público de R$ 108,5 milhões em Bom Jardim porque a tarifa ficou 28% acima do cálculo da prefeitura. Importa porque mostra como os órgãos de controle examinam a tarifa técnica e o equilíbrio econômico-financeiro das concessões de ônibus.",
-  "Segundo o InfoMoney e o Poder360, Lula disse querer elevar a taxa de investimento do país para mais de 20% do PIB e ampliar ou universalizar o Pé-de-Meia. Importa porque é uma meta de desenvolvimento que precisa ser compatibilizada com o ajuste fiscal em discussão."
+  "Segundo o Boletim Focus divulgado pelo Banco Central nesta segunda (30), o mercado elevou as projeções de inflação e dólar para 2026; a Folha informa que os economistas esperam PIB abaixo de 1% em 2027 e inflação acima de 5%. Importa porque uma combinação de crescimento fraco e inflação persistente estreita o espaço para cortar a Selic, hoje em 13,75%.",
+  "De acordo com o IBGE, a cesta do IPCA foi atualizada com base na POF 2024-2025: acessórios de celular e vacina entram, correio e telefone fixo saem, e o número de subitens cai de 377 para 353 (Folha e Valor). O Valor destaca que Transportes ampliam a liderança como grupo de maior peso a partir de 2027. Para quem opera ônibus, isso significa que tarifas e combustíveis vão pesar mais no índice oficial e na leitura política dos reajustes.",
+  "O presidente da NTU, entidade das empresas de ônibus urbanos, disse que a PEC da Tarifa Zero 'não dará certo' (Poder360 e BossaNews), enquanto o deputado Zeca Dirceu defende urgência na votação na Câmara, segundo seu site. O debate define quem paga o custo do sistema: o passageiro pela tarifa ou o orçamento público por subsídio.",
+  "O Valor relata que o Ibovespa sobe e os juros futuros caem com a expectativa de corte da Selic, e que o dólar oscila em dia de Ptax de fim de mês. Lá fora, o Deutsche Bank projeta mais três altas de juros pelo Fed, segundo a TMGM, e o presidente do BC do Japão sinalizou alta em dezembro, de acordo com a Folha. Juros mais altos no exterior podem pressionar o câmbio e limitar a queda da Selic.",
+  "A Folha informa que fabricantes de equipamentos ferroviários pedem ao governo aumento do imposto de importação sobre locomotivas, vagões e rodas, e que as concessionárias de ferrovias se opõem. É um caso clássico de conflito entre proteção da indústria nacional e custo de investimento de quem usa os equipamentos."
  ],
  "acompanhar_hoje": [
-  "Reação do dólar e da curva de juros futuros ao primeiro pregão após a semana de euforia com Trabuco.",
-  "Boletim Focus: projeções de IPCA e Selic para 2027, para checar se o mercado sustenta a tese de corte de juros ou a de inflação mais alta.",
-  "Preço do diesel nas refinarias, já que o Brent recuou cerca de 4% e o dólar caiu, o que pode aliviar o custo por km.",
-  "Detalhes do plano fiscal da nova equipe da Fazenda, sobretudo sobre gastos e previdência."
+  "Tramitação e eventual pauta da PEC da Tarifa Zero na Câmara, e se o texto prevê fonte de financiamento",
+  "Detalhes dos novos pesos do IPCA para ônibus urbano, ônibus intermunicipal e óleo diesel na nota técnica do IBGE",
+  "Dados de emprego dos EUA nesta semana e o reflexo no dólar e nos juros futuros brasileiros",
+  "Projeção de Selic para o fim de 2026 e 2027 no próprio Focus"
  ],
- "pergunta_estudo": "Em Economia Brasileira Contemporânea I: com a inflação projetada no maior nível em quatro anos e o câmbio em forte apreciação, como o tripé macroeconômico (metas de inflação, câmbio flutuante e meta fiscal) explica a possibilidade de cortes na Selic, e que papel um ajuste fiscal mais gradual teria nessa decisão?",
- "conceito": "taylor",
+ "pergunta_estudo": "Economia do Setor Público: considerando a PEC da Tarifa Zero, compare o financiamento do transporte coletivo pela tarifa paga pelo usuário com o financiamento por tributos gerais. Discuta externalidades, incidência tributária e equidade, e explique o que muda no equilíbrio econômico-financeiro dos contratos de concessão.",
+ "conceito": "subsidio",
  "itens": [
-  "44163b0ffd424c81",
-  "7bf3486867911ba1",
-  "ec06544be5435e9c",
-  "5d353b558bf45e63",
-  "d9e777199880ece2",
-  "bfb5a8c9b488bb1c",
-  "1d1bf215b137ae8e"
+  "0915c90d8f8b34ec",
+  "dd20a0517161dbd1",
+  "ea0ed61ea4077dcf",
+  "f9e0777a94b5388a",
+  "f45bd59934fee812",
+  "ed90103682302651",
+  "def038ef18dded5a",
+  "26d039e9147e792d",
+  "7391e7a2de738df6",
+  "d10d4c35986286ea",
+  "613f8302ed52299a"
  ],
- "date": "2026-11-29",
- "created": "2026-11-29T13:33:55.259336+00:00",
+ "date": "2026-11-30",
+ "created": "2026-11-30T15:45:10.045652+00:00",
  "model": "claude-opus-5-5"
 }
