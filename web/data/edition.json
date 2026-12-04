@@ -1,34 +1,31 @@
 {
- "manchete": "Focus piora inflação e PIB, IBGE muda a cesta do IPCA com transportes ganhando peso e a PEC da Tarifa Zero divide setor e Congresso",
+ "manchete": "Decepção com o ajuste fiscal pressiona juros futuros e dólar, enquanto a IFI eleva o juro neutro para 6,1% e a OCDE corta a previsão de crescimento do Brasil",
  "resumo": [
-  "Segundo o Boletim Focus divulgado pelo Banco Central nesta segunda (30), o mercado elevou as projeções de inflação e dólar para 2026; a Folha informa que os economistas esperam PIB abaixo de 1% em 2027 e inflação acima de 5%. Importa porque uma combinação de crescimento fraco e inflação persistente estreita o espaço para cortar a Selic, hoje em 13,75%.",
-  "De acordo com o IBGE, a cesta do IPCA foi atualizada com base na POF 2024-2025: acessórios de celular e vacina entram, correio e telefone fixo saem, e o número de subitens cai de 377 para 353 (Folha e Valor). O Valor destaca que Transportes ampliam a liderança como grupo de maior peso a partir de 2027. Para quem opera ônibus, isso significa que tarifas e combustíveis vão pesar mais no índice oficial e na leitura política dos reajustes.",
-  "O presidente da NTU, entidade das empresas de ônibus urbanos, disse que a PEC da Tarifa Zero 'não dará certo' (Poder360 e BossaNews), enquanto o deputado Zeca Dirceu defende urgência na votação na Câmara, segundo seu site. O debate define quem paga o custo do sistema: o passageiro pela tarifa ou o orçamento público por subsídio.",
-  "O Valor relata que o Ibovespa sobe e os juros futuros caem com a expectativa de corte da Selic, e que o dólar oscila em dia de Ptax de fim de mês. Lá fora, o Deutsche Bank projeta mais três altas de juros pelo Fed, segundo a TMGM, e o presidente do BC do Japão sinalizou alta em dezembro, de acordo com a Folha. Juros mais altos no exterior podem pressionar o câmbio e limitar a queda da Selic.",
-  "A Folha informa que fabricantes de equipamentos ferroviários pedem ao governo aumento do imposto de importação sobre locomotivas, vagões e rodas, e que as concessionárias de ferrovias se opõem. É um caso clássico de conflito entre proteção da indústria nacional e custo de investimento de quem usa os equipamentos."
+  "Juros futuros voltaram a subir forte e quase toda a curva opera acima de 14%, segundo o Valor, por mau humor dos investidores com a resistência do governo a um ajuste fiscal mais profundo. Importa porque juro longo mais alto encarece todo o crédito, inclusive o financiamento de frota.",
+  "O dólar subiu 1,77% na quinta e fechou perto de R$ 5,68, de acordo com a Agência Brasil. Na sexta, o Valor relata que o payroll americano aliviou câmbio e juros e o Ibovespa passou a subir. Câmbio mais alto tende a pressionar preços de insumos importados, como diesel e peças.",
+  "A IFI, órgão do Senado, estimou o juro real neutro em 6,1% ao ano no 3º trimestre de 2026, segundo o Valor e o Poder360. Importa porque, quanto maior o juro neutro, menos restritiva é uma Selic de 13,75% e menor o espaço para cortes, e isso dialoga diretamente com o debate fiscal.",
+  "A OCDE reduziu as projeções de crescimento do Brasil para 2026 e 2027, citando juros altos, inflação e o conflito no Oriente Médio, segundo o G1, que também informa recuo de 0,4% do PIB no 3º trimestre. Atividade mais fraca pode reduzir a demanda por transporte e a arrecadação.",
+  "A ANTT aprovou o plano de fiscalização econômico-financeira para 2027, que acompanha endividamento, solvência e obrigações trabalhistas de 17 empresas do transporte semiurbano interestadual, segundo o Diário do Transporte. É um sinal de que o regulador olha a capacidade financeira das operadoras de manter o serviço.",
+  "O orçamento de São Paulo para 2027, aprovado em primeira votação, corta cerca de R$ 190,8 milhões da eletrificação de ônibus, prevê R$ 500 milhões para biometano e aumenta os subsídios à tarifa, segundo o Diário do Transporte. Mostra como a tarifa pública depende cada vez mais do orçamento municipal."
  ],
  "acompanhar_hoje": [
-  "Tramitação e eventual pauta da PEC da Tarifa Zero na Câmara, e se o texto prevê fonte de financiamento",
-  "Detalhes dos novos pesos do IPCA para ônibus urbano, ônibus intermunicipal e óleo diesel na nota técnica do IBGE",
-  "Dados de emprego dos EUA nesta semana e o reflexo no dólar e nos juros futuros brasileiros",
-  "Projeção de Selic para o fim de 2026 e 2027 no próprio Focus"
+  "Fechamento dos DIs longos e do dólar: se seguirem acima de 14% e perto de R$ 5,6–5,7, confirma-se a leitura de prêmio de risco fiscal",
+  "Detalhes ou sinalizações do governo sobre a segunda etapa do ajuste fiscal",
+  "Repasse da queda de 5,4% do Brent ao diesel, a ser checado na política de preços da Petrobras e na ANP",
+  "Expectativas para a decisão do Fed na próxima semana, com alta de 0,25 p.p. esperada segundo a imprensa americana"
  ],
- "pergunta_estudo": "Economia do Setor Público: considerando a PEC da Tarifa Zero, compare o financiamento do transporte coletivo pela tarifa paga pelo usuário com o financiamento por tributos gerais. Discuta externalidades, incidência tributária e equidade, e explique o que muda no equilíbrio econômico-financeiro dos contratos de concessão.",
- "conceito": "subsidio",
+ "pergunta_estudo": "(Economia do Setor Público) Se a IFI estima o juro real neutro em 6,1% e o mercado exige prêmio crescente diante de um ajuste fiscal considerado insuficiente, como a dinâmica da dívida pública (juros reais, crescimento do PIB e resultado primário) explica a relação entre política fiscal e o nível do juro neutro? Compare a leitura ortodoxa (dominância fiscal e prêmio de risco) com a heterodoxa (juro como variável de política e distribuição).",
+ "conceito": "divida",
  "itens": [
-  "0915c90d8f8b34ec",
-  "dd20a0517161dbd1",
-  "ea0ed61ea4077dcf",
-  "f9e0777a94b5388a",
-  "f45bd59934fee812",
-  "ed90103682302651",
-  "def038ef18dded5a",
-  "26d039e9147e792d",
-  "7391e7a2de738df6",
-  "d10d4c35986286ea",
-  "613f8302ed52299a"
+  "62ae85111b1d6327",
+  "cc5b8d92765751aa",
+  "4219218cca498695",
+  "555bf9a5ce780f98",
+  "1107a5ccfde21088",
+  "5b35c2487286ee19",
+  "bd87d06e41597885"
  ],
- "date": "2026-11-30",
- "created": "2026-11-30T15:45:10.045652+00:00",
+ "date": "2026-12-04",
+ "created": "2026-12-04T15:03:55.696858+00:00",
  "model": "claude-opus-5-5"
 }

@@ -275,12 +275,12 @@
   ]
  },
  "2026-12-04": {
-  "calls": 4,
-  "in": 2846,
-  "out": 4476,
-  "cache_read": 12246,
-  "cache_write": 4082,
-  "usd": 0.1238,
+  "calls": 11,
+  "in": 21991,
+  "out": 14251,
+  "cache_read": 24492,
+  "cache_write": 20912,
+  "usd": 0.4825,
   "models": [
    "claude-opus-5-5"
   ]
